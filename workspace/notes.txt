@@ -1,0 +1,4 @@
+3 Tips for Learning Rust:
+1. Practice regularly by building small projects.
+2. Read documentation and explore open-source libraries.
+3. Join coding communities for feedback.
