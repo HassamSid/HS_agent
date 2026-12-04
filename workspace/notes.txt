@@ -1,4 +1,234 @@
-3 Tips for Learning Rust:
-1. Practice regularly by building small projects.
-2. Read documentation and explore open-source libraries.
-3. Join coding communities for feedback.
+# 🐍 Python Learning Roadmap - 30 Days
+
+## Week 1: Foundations (Days 1-7)
+
+### Day 1: Setup & Basics
+- Install Python (python.org) and VS Code/PyCharm
+- Learn about variables, data types (int, float, str, bool)
+- Basic operators (+, -, *, /, %, //, **)
+- Input() and print() functions
+- Comments (# for single line, """ for multi-line)
+
+### Day 2: Control Flow - Part 1
+- Conditional statements: if, elif, else
+- Logical operators (and, or, not)
+- Comparison operators (<, >, <=, >=, ==, !=)
+
+### Day 3: Loops & Iteration
+- for loops with range()
+- while loops
+- break and continue statements
+- Nested loops
+
+### Day 4: Data Structures - Part 1 (Lists)
+- Creating lists: [], list(), from string
+- Accessing elements by index (0-based)
+- List methods: append(), remove(), pop(), insert(), sort()
+- Slicing: list[start:end], list[::-1] for reverse
+
+### Day 5: Data Structures - Part 2 (Tuples, Sets, Dictionaries)
+- Tuples: immutable lists ()
+- Sets: unordered, unique elements {}
+- Dictionaries: key-value pairs {}
+- Dictionary methods: get(), keys(), values(), items()
+
+### Day 6: String Manipulation
+- String indexing and slicing
+- Common string methods: upper(), lower(), split(), join(), replace(), strip()
+- f-strings for formatted output: f"Hello {name}"
+- String formatting with format() method
+
+### Day 7: Review & Mini Project
+- Practice exercises from HackerRank/LeetCode Easy
+- Build a simple calculator or number guessing game
+
+---
+
+## Week 2: Functions & Modules (Days 8-14)
+
+### Day 8: Defining Functions
+- def function_name(parameters):
+- Return statement and return values
+- Default arguments
+- Variable-length arguments (*args, **kwargs)
+
+### Day 9: Scope & Lambda Functions
+- Local vs global variables
+- LEGB rule (Local, Enclosing, Global, Built-in)
+- Lambda functions for simple operations
+- map(), filter(), reduce()
+
+### Day 10: Modules & Packages
+- Importing modules: import math, from math import pi
+- Standard libraries to explore: random, datetime, os, sys
+- Creating your own module (.py file)
+
+### Day 11: File Handling - Part 1
+- Opening files: open('file.txt', 'r')
+- Reading: read(), readline(),.readlines()
+- Writing: write(), writelines()
+- Context manager with 'with' statement (best practice!)
+
+### Day 12: Error Handling & Debugging
+- try/except/else/finally blocks
+- Common exceptions: ValueError, TypeError, FileNotFoundError
+- Using assert for testing
+- Basic debugging techniques
+
+### Day 13: List Comprehensions & Generators
+- [x**2 for x in range(10)]
+- Nested list comprehensions
+- Generator functions with yield
+- Memory efficiency of generators
+
+### Day 14: Review & Mini Project
+- Build a to-do list manager using files and functions
+- Create a simple text-based adventure game
+
+---
+
+## Week 3: Object-Oriented Programming (Days 15-21)
+
+### Day 15: Classes & Objects - Part 1
+- class ClassName:
+- __init__ method (constructor)
+- self parameter
+- Instance vs class attributes
+- Creating objects and calling methods
+
+### Day 16: Classes & Objects - Part 2
+- Inheritance: parent/child classes
+- super() function
+- Method overriding
+- Multiple inheritance basics
+
+### Day 17: Special Methods (Magic Methods)
+- __str__ and __repr__ for string representation
+- __len__, __getitem__ for custom behavior
+- Operator overloading: __add__, __eq__, etc.
+- Property decorators @property
+
+### Day 18: OOP Design Principles
+- Encapsulation (private variables with _)
+- Polymorphism
+- Abstraction using abc module
+- Class vs instance methods (@classmethod, @staticmethod)
+
+### Day 19: Working with External Libraries
+- pip install package_name
+- Popular libraries: requests, pandas, numpy, matplotlib
+- Reading documentation (docs.python.org)
+
+### Day 20: Decorators & Context Managers
+- Understanding decorators: @decorator syntax
+- Creating simple decorators
+- Custom context managers (__enter__, __exit__)
+
+### Day 21: Review & Mini Project
+- Build a Bank Account class with deposits, withdrawals, balance checks
+- Create a Student management system using inheritance
+
+---
+
+## Week 4: Advanced Topics & Final Project (Days 22-30)
+
+### Day 22: Regular Expressions
+- re module basics
+- Patterns: search(), findall(), sub()
+- Character classes, quantifiers, anchors
+
+### Day 23: Data Processing with Pandas
+- Creating DataFrames from CSV/Excel
+- Basic data manipulation (filtering, grouping)
+- Merging and joining DataFrames
+
+### Day 24: Web Scraping Basics
+- requests library for HTTP requests
+- BeautifulSoup for HTML parsing
+- Ethical scraping practices
+
+### Day 25: Database Interaction
+- SQLite basics with sqlite3 module
+- CRUD operations (Create, Read, Update, Delete)
+- Using SQLAlchemy ORM (optional)
+
+### Day 26: API Integration
+- Working with REST APIs using requests
+- JSON data handling
+- Building a simple weather app or news fetcher
+
+### Day 27: Testing Your Code
+- unittest module basics
+- Writing test cases
+- Test-driven development concept
+
+### Day 28: Final Project Planning
+- Choose your project idea
+- Break it into tasks
+- Set milestones
+
+### Day 29: Build & Debug Final Project
+- Implement features one by one
+- Write tests as you go
+- Document your code with docstrings
+
+### Day 30: Polish & Present
+- Clean up code, add comments
+- Create a README.md for your project
+- Review all concepts learned
+- Plan next learning steps
+
+---
+
+## 📚 Recommended Resources
+
+### Free Learning Platforms
+- [Python.org](https://www.python.org/) - Official documentation
+- [Real Python](https://realpython.com/) - Tutorials and articles
+- [FreeCodeCamp](https://www.freecodecamp.org/learn/python) - Full courses
+- [W3Schools Python Tutorial](https://www.w3schools.com/python/)
+
+### Practice Platforms
+- [HackerRank](https://www.hackerrank.com/domains/python)
+- [Edabit](https://edabit.com/)
+- [Codewars](https://codewars.com/)
+
+### Books (Free PDFs available online)
+- "Python Crash Course" by Eric Matthes
+- "Automate the Boring Stuff with Python" by Al Sweigart
+
+---
+
+## 🎯 Tips for Success
+
+1. **Code every day** - Consistency beats intensity
+2. **Type everything** - Don't just read, write code yourself
+3. **Use version control** - Start using Git from Day 1
+4. **Join communities** - Stack Overflow, Reddit r/learnpython, Discord servers
+5. **Build projects** - Apply what you learn immediately
+6. **Don't memorize** - Understand concepts and look things up when needed
+
+---
+
+## 📝 Daily Practice Routine (30-60 minutes)
+
+| Time | Activity |
+|------|----------|
+| 10 min | Review previous day's notes |
+| 20 min | Solve 2-3 practice problems |
+| 15 min | Write a small program using new concepts |
+| 5 min | Plan tomorrow's learning goals |
+
+---
+
+## ✅ Self-Assessment Checklist
+
+After each week, ask yourself:
+- [ ] Can I explain the key concepts to someone else?
+- [ ] Have I written at least 100 lines of code this week?
+- [ ] Did I solve problems on a practice platform?
+- [ ] Am I comfortable with the material or do I need review?
+
+---
+
+**Good luck! 🚀 Start today and keep coding!**

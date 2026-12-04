@@ -4,8 +4,8 @@ from pathlib import Path
 from openai import OpenAI
 from tavily import TavilyClient
 
-BASE_URL = os.environ.get("LLM_BASE_URL", "http://127.0.0.1:1234/v1")
-MODEL = os.environ.get("LLM_MODEL", "lfm2.5-1.2b-instruct")
+BASE_URL = os.environ.get("LLM_BASE_URL", "http://26.115.78.248:1234/v1")
+MODEL = os.environ.get("LLM_MODEL", "deepseek-v4-pro-qwen3.5-9b-mtp")
 API_KEY = os.environ.get("LLM_API_KEY", "not_needed")
 
 WORKSPACE = Path("workspace").resolve()
