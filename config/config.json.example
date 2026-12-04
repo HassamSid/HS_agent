@@ -1,6 +1,0 @@
-{
-  "model": "google/gemma-4-e4b",
-  "base_url": "http://localhost:1234/v1",
-  "max_steps": 15,
-  "tavily_api_key": "tvly-dev-your-key"
-}
