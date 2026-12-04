@@ -3,9 +3,11 @@ name = "personalagent"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.14"
 dependencies = [
     "ipykernel>=7.3.0",
     "openai>=3.28.0",
     "tavily-python>=0.8.5",
+    "fastapi[standard]>=0.114.0",
+    "uvicorn[standard]>=0.30.0",
 ]
