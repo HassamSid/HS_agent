@@ -24,7 +24,7 @@ The core logic lives in `Agent.py`. It follows this loop:
 
 ## Requirements
 
-- Python >= 3.10
+- Python >= 3.14
 - A local LLM server that speaks the OpenAI API (e.g., LM Studio at http://127.0.0.1:1234/v1)
 
 Install dependencies with:
@@ -41,8 +41,8 @@ Create a `.env` file in the project root:
 
 ```ini
 LLM_BASE_URL="http://127.0.0.1:1234/v1"
-LLM_MODEL="lfm2.5-1.2b-instruct"
-TAVILY_API_KEY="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"
+LLM_MODEL="any model"
+TAVILY_API_KEY="tvly-dev-createyourown"
 ```
 
 Adjust `LLM_BASE_URL` and `LLM_MODEL` if you are using a different local server or model. Update `TAVILY_API_KEY` with your own key from https://app.tavily.com/.
@@ -101,10 +101,20 @@ Edit constants at the top of `Agent.py`:
 $ python Agent.py "Explain quantum entanglement in simple terms and write a short article to workspace/quantum_intro.md."
 
 [step 1] web_search({"query": "quantum entanglement simple explanation"})
-[step 2] write_file({"path": "workspace/quantum_intro.md", "content": "## Quantum Entanglement\n\n... (article content) ..."})
+[step 2] write_file({"path": "workspace/quantum_intro.md", ...})
 
 The agent has completed the task. A summary article is now available at workspace/quantum_intro.md.
 ```
+
+## Example Output
+
+Run this command to generate a quantum physics tutorial:
+
+```bash
+python Agent.py "Explain quantum entanglement in simple terms and write a short article to workspace/quantum_intro.md."
+```
+
+The agent will search the web, reason about the topic, and produce an educational markdown file at `workspace/quantum_intro.md`. See that file for a sample output.
 
 ## How to Clone
 
@@ -121,15 +131,15 @@ git clone https://github.com/HassamSid/HS_agent.git
 
 Make sure you have the following installed on your system:
 
-- Python 3.10 or higher (Python 3.11 recommended)
+- Python 3.10 or higher (Python 3.14 recommended)
 - Git for cloning
 - A local LLM server running (e.g., LM Studio, Ollama, or any OpenAI-compatible API server)
 
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PersonalAgent.git
-cd PersonalAgent
+git clone https://github.com/HassamSid/HS_agent.git
+cd HS_agent
 ```
 
 ### Step 2: Create a Virtual Environment
