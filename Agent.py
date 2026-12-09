@@ -5,7 +5,7 @@ from openai import OpenAI
 from tavily import TavilyClient
 
 BASE_URL = os.environ.get("LLM_BASE_URL", "http://127.0.0.1:1234/v1")
-MODEL = os.environ.get("LLM_MODEL", "lfm2.5-1.2b-instruct")
+MODEL = os.environ.get("LLM_MODEL", "any local model")
 API_KEY = os.environ.get("LLM_API_KEY", "not_needed")
 
 WORKSPACE = Path("workspace").resolve()
@@ -15,7 +15,7 @@ print(f"Workspace folder: {WORKSPACE}")
 MAX_STEPS = 15
 MAX_OUTPUT_CHARS = 20_000
 REQUIRE_APPROVAL_FOR_WRITES = True
-TAVILY_API_KEY = os.environ.get("TAVILY_API_KEY", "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")
+TAVILY_API_KEY = os.environ.get("TAVILY_API_KEY", "your api key here")
 print(f"Tavily API Key: {TAVILY_API_KEY}")
 
 TAVILY_CLIENT = TavilyClient(api_key=TAVILY_API_KEY)
